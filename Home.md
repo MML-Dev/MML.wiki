@@ -1,3 +1,3 @@
-Welcome to the SINS (name subject to change) wiki!
+Welcome to the MML wiki!
 
 // TODO
